@@ -40,6 +40,12 @@ header nav a:hover{text-decoration:underline;text-underline-offset:5px;text-deco
 .tasto:hover{background:var(--verde-s)}
 .tasto:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
 .tasto svg{width:22px;height:22px;flex:none}
+.avviso{width:min(440px,calc(100% - 32px));margin:auto;padding:28px 24px 22px;border:var(--linea);border-radius:18px;background:var(--ambra);color:var(--ink);box-shadow:0 8px 0 var(--ink);text-align:center}
+.avviso::backdrop{background:rgba(53,25,12,.65)}
+.avviso h2{margin:0 0 10px;font-size:1.5rem;line-height:1.2}
+.avviso p{margin:0 0 20px}
+.avviso .tasto{width:100%}
+.avviso button{margin-top:16px;padding:8px 12px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 .tasto.chiaro{background:#fff;color:var(--ink)}.tasto.chiaro:hover{background:var(--menta)}
 .tasto.piccolo{min-height:44px;padding:6px 16px;font-size:1rem;border-radius:11px;box-shadow:0 3px 0 var(--ink)}
 .tasto[aria-disabled=true]{background:#efe3d2;color:var(--ink);box-shadow:none;cursor:default}
@@ -250,6 +256,15 @@ footer p{font-size:.95rem;flex:1 1 340px}
   <p><a href="LICENZA.txt">Licenza d'uso</a> · © 2026 Micene22. Progetto indipendente, non collegato ad Anthropic, OpenAI o ai siti di annunci. Questa pagina non usa cookie e non ti traccia.</p>
 </div></footer>
 
+<dialog class="avviso" id="avviso" aria-labelledby="avviso-titolo">
+  <form method="dialog">
+    <h2 id="avviso-titolo"></h2>
+    <p id="avviso-testo"></p>
+    <a class="tasto" id="avviso-dona" target="_blank" rel="noopener">Fai una donazione</a>
+    <button>No, grazie</button>
+  </form>
+</dialog>
+
 <script>
 {
   // ---- Da compilare prima di pubblicare ----
@@ -267,6 +282,22 @@ footer p{font-size:.95rem;flex:1 1 340px}
   if (SITO.dona) {
     document.getElementById('tasto-dona').href = SITO.dona
     for (const e of document.querySelectorAll('[data-dona]')) e.hidden = false
+
+    // Due inviti a donare: poco dopo l'arrivo e quando parte il download (che non viene fermato).
+    const avviso = document.getElementById('avviso')
+    const invita = (titolo, testo) => {
+      document.getElementById('avviso-titolo').textContent = titolo
+      document.getElementById('avviso-testo').textContent = testo
+      if (!avviso.open) avviso.showModal()
+    }
+    document.getElementById('avviso-dona').href = SITO.dona
+    document.getElementById('avviso-dona').addEventListener('click', () => setTimeout(() => avviso.close()))
+    avviso.addEventListener('click', (e) => { if (e.target === avviso) avviso.close() })
+    const primo = setTimeout(() => invita('Ti va di sostenere ATS Breaker?', "È gratis e lo porta avanti una persona sola. Un'offerta libera, anche 3 euro, aiuta a migliorarlo."), 3500)
+    if (SITO.scarica) t.addEventListener('click', () => {
+      clearTimeout(primo)
+      setTimeout(() => invita('Il download è partito', "Grazie! Se ti va, sostieni il progetto con un'offerta libera: anche 3 euro aiutano."), 400)
+    })
   }
 }
 </script>
