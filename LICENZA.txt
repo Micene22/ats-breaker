@@ -1,0 +1,25 @@
+ATS BREAKER - LICENZA D'USO
+Copyright (c) 2026 Micene22. Tutti i diritti riservati.
+
+Scaricando, installando o usando ATS Breaker accetti queste condizioni.
+
+COSA PUOI FARE
+- Installare e usare gratuitamente il programma sui tuoi computer, per la tua ricerca di lavoro.
+
+COSA NON PUOI FARE, SENZA UN PERMESSO SCRITTO DELL'AUTORE
+- Modificare il programma, i suoi file o le istruzioni che contiene, o ricavarne un altro programma.
+- Copiare parti del codice, dei testi o della grafica in altri progetti.
+- Ridistribuirlo, ricaricarlo su altri siti, venderlo, noleggiarlo o offrirlo come servizio. Per farlo conoscere, condividi il link alla pagina ufficiale: https://github.com/Micene22/ats-breaker
+- Togliere o cambiare il nome dell'autore e questo avviso.
+Restano salvi i diritti che la legge ti riconosce e a cui non si puo' rinunciare.
+
+NESSUNA GARANZIA
+Il programma e' una versione di prova, fornito cosi' com'e', senza garanzie. Puo' sbagliare: controlla sempre CV, lettere e moduli prima di inviarli.
+Nei limiti consentiti dalla legge, l'autore non risponde di danni, candidature perse o inviate per errore, ne' di limitazioni ai tuoi account
+sui siti di lavoro. Rispettare le regole di quei siti e dei servizi di intelligenza artificiale che colleghi e' compito tuo.
+
+COMPONENTI DI ALTRI
+ATS Breaker include programmi e materiali di altri (tra cui Python, Chromium, le librerie usate e i modelli 3D di Kenney), che restano
+soggetti alle loro licenze: per quelle parti valgono le loro condizioni.
+
+Progetto indipendente, non collegato ad Anthropic, OpenAI o ai siti di annunci.

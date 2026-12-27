@@ -215,6 +215,7 @@ footer p{font-size:.95rem;flex:1 1 340px}
       <li>Apri ATS Breaker dal desktop, collega Claude o ChatGPT e aggiungi il tuo CV.</li>
     </ol>
     <div class="tasti"><a class="tasto chiaro" id="tasto-scarica" href="#scarica"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg><span>Scarica per Windows</span></a></div>
+    <small>Scaricando accetti la <a href="LICENZA.txt">licenza d'uso</a>.</small>
     <small>Versione <span id="versione"></span>, <span id="peso"></span>.</small>
   </div>
   <div class="foglio">
@@ -229,6 +230,7 @@ footer p{font-size:.95rem;flex:1 1 340px}
 
 <section class="banda" id="domande"><div class="dentro">
   <h2>Domande</h2>
+  <details><summary>Posso modificarlo o passarlo ad altri?</summary><p>No. Puoi usarlo gratis sul tuo computer, ma non modificarlo, copiarlo o rivenderlo: è scritto nella <a href="LICENZA.txt">licenza</a>. Per farlo conoscere, condividi il link a questa pagina.</p></details>
   <details><summary>Quanto costa?</summary><p>La versione di prova è gratuita. Paghi solo il tuo eventuale abbonamento a Claude o ChatGPT: non servono chiavi e non ci sono altri costi.</p></details>
   <details><summary>Cosa vuol dire ATS?</summary><p>Sono i programmi con cui molte aziende raccolgono e ordinano i CV. ATS Breaker ti aiuta a mandare un CV che questi programmi leggono bene e che risponde davvero all'annuncio. Non promette colloqui e non usa trucchi.</p></details>
   <details><summary>Funziona su Mac o telefono?</summary><p>Per ora no, solo su Windows.</p></details>
@@ -245,14 +247,14 @@ footer p{font-size:.95rem;flex:1 1 340px}
 <footer><div class="dentro">
   <img src="img/logo.png" alt="ATS Breaker" width="440" height="474">
   <p>Ideato e sviluppato da <a href="https://github.com/Micene22" rel="noopener">Micene22</a> con il supporto di Claude Code. Modelli 3D di <a href="https://kenney.nl" rel="noopener">Kenney</a> (CC0), carattere Rubik (SIL Open Font License).</p>
-  <p>Progetto indipendente, non collegato ad Anthropic, OpenAI o ai siti di annunci. Questa pagina non usa cookie e non ti traccia.</p>
+  <p><a href="LICENZA.txt">Licenza d'uso</a> · © 2026 Micene22. Progetto indipendente, non collegato ad Anthropic, OpenAI o ai siti di annunci. Questa pagina non usa cookie e non ti traccia.</p>
 </div></footer>
 
 <script>
 {
   // ---- Da compilare prima di pubblicare ----
   const SITO = {
-    versione: '0.9.2',
+    versione: '0.9.3',
     peso: '466 MB',
     scarica: 'https://github.com/Micene22/ats-breaker/releases/latest/download/ATS-Breaker-Setup.exe',   // link diretto al file «Installa ATS Breaker»
     dona: 'https://paypal.me/micene2293',      // link per le donazioni: finché è vuoto, il tasto resta nascosto
